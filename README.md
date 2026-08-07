@@ -1,9 +1,7 @@
 # Multi-clinic nurse allocation benchmark — replication archive
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21739562.svg)](https://doi.org/10.5281/zenodo.21739562)
 
-Companion to: "Stochastic programming, metaheuristics, and large language model agents for
-demand-driven multi-clinic nurse allocation: a multi-metric evaluation on real hospital data"
-(A. Muluk & Jonrinaldi, Universitas Andalas).
+Companion to: "Information versus method: an oracle-referenced protocol for attributing decision regret in public-sector resource allocation, with evidence from an Indonesian public hospital" (A. Muluk & Jonrinaldi, Universitas Andalas; D. A. Ardi, PT Digdaya Solusi Sistem).
 
 ## Contents
 - `code/` — full pipeline: `instances.py` (data, forecasts, scenarios), `methods.py` (MILP/SAA/PI, SA, GA),
